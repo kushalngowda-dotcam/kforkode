@@ -1,0 +1,24 @@
+# Models
+models/
+*.pth
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtualenv
+venv/
+myenv/
+
+# Data
+data/
+
+# Streamlit
+.streamlit/
+
+# Additional ignores from remote
+.env
+*.log
+.DS_Store
+
